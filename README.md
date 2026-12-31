@@ -170,7 +170,7 @@ The bank has a labeled dataset where each transaction is marked as fraudulent or
 
 - **Full online study guide & flashcards:** [AIB-C01 Study Guide on PassIT](https://passitstudy.com/en/guides/aws_aib_c01/)
 - **5 more explained exam questions:** [AIB-C01 Free Exam Questions](https://passitstudy.com/en/certifications/aws_aib_c01/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free AIB-C01 mock exam](https://passitstudy.com/en/demo/aws_aib_c01/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free AIB-C01 practice exam](https://passitstudy.com/en/exam/aws_aib_c01/)
 - **Complete bank (370 explained questions, 120 flashcards, 54 cheat-sheet cards, 4 guide chapters, €2.99 one-time, no subscription):** [AIB-C01 Certification Pack](https://passitstudy.com/en/certifications/aws_aib_c01/)
 
 ## Disclaimer
